@@ -1,0 +1,4 @@
+pykokoro
+fastapi
+uvicorn
+soundfile
